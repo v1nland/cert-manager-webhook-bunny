@@ -1,0 +1,6 @@
+{
+  "apiSecretRef": {
+    "Name": "bunny-credentials",
+    "Key": "accessKey"
+  }
+}
